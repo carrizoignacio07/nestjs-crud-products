@@ -1,5 +1,5 @@
 {
-  "name": "proyecto-nestjs-nextjs",
+  "name": "nestjs-crud-products",
   "version": "1.0.0",
   "description": "CRUD Products",
   "main": "index.js",
@@ -11,10 +11,6 @@
     "frontend",
     "backend"
   ],
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/carrizoignacio07/proyecto-nestjs-nextjs.git"
-  },
   "keywords": [
     "nestjs",
     "nextjs",
@@ -23,12 +19,5 @@
   ],
   "author": "JuaniDev",
   "license": "ISC",
-  "type": "module",
-  "bugs": {
-    "url": "https://github.com/carrizoignacio07/proyecto-nestjs-nextjs/issues"
-  },
-  "dependencies": {
-    "@prisma/orm-postgres": "8.0.0-rc.25"
-  },
-  "homepage": "https://github.com/carrizoignacio07/proyecto-nestjs-nextjs#readme"
+  "type": "module"
 }
