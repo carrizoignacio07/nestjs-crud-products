@@ -27,6 +27,9 @@ const nextConfig: NextConfig = {
     contentDispositionType: "attachment",
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
+  env: {
+    BACKEND_URL: "URL",
+  },
 };
 
 export default nextConfig;

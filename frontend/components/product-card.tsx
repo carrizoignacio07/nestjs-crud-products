@@ -9,7 +9,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
-import { deleteProduct } from "@/app/products/product-api.client";
+import { deleteProduct } from "@/app/products/product-api";
 import { Product } from "@/types";
 
 type Props = {
@@ -30,6 +30,7 @@ export function ProductCard({ product }: Props) {
       onClick={() => {
         router.push(`/products/${product.id}`);
       }}
+      className="cursor-pointer"
     >
       <CardHeader>
         <CardTitle className="flex justify-between">

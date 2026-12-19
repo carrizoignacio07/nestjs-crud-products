@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { useForm } from "react-hook-form";
-import { createProduct, updateProduct } from "../product-api.client";
+import { createProduct, updateProduct } from "../product-api";
 import { useRouter } from "next/navigation";
 import type { Product, newProduct } from "@/types/index";
 
@@ -28,7 +28,6 @@ export function ProductForm({ product }: ProductFormProps) {
       image: product?.image ?? "",
     },
   });
-
   const router = useRouter();
   const isEditing = Boolean(product);
   const onSubmit = handleSubmit(async (data) => {
